@@ -1,0 +1,9 @@
+raw_review,clean_review,sentiment,tokens,word_count
+The movie was fantastic and the performances were excellent!,the movie was fantastic and the performances were excellent!,positive,the movie was fantastic and the performances were excellent,9
+I did not enjoy this film; the story was slow and confusing.,i did not enjoy this film; the story was slow and confusing.,negative,i did not enjoy this film the story was slow and confusing,12
+An engaging story with wonderful music and a memorable ending.,an engaging story with wonderful music and a memorable ending.,positive,an engaging story with wonderful music and a memorable ending,10
+Terrible acting and a predictable plot. Not recommended.,terrible acting and a predictable plot. not recommended.,negative,terrible acting and a predictable plot not recommended,8
+Absolutely loved it. The direction and visuals were beautiful.,absolutely loved it. the direction and visuals were beautiful.,positive,absolutely loved it the direction and visuals were beautiful,9
+The film was boring and far too long.,the film was boring and far too long.,negative,the film was boring and far too long,8
+"Good characters, strong writing, and a satisfying conclusion.","good characters, strong writing, and a satisfying conclusion.",positive,good characters strong writing and a satisfying conclusion,8
+Not good at all; the editing was messy and the dialogue was weak.,not good at all; the editing was messy and the dialogue was weak.,negative,not good at all the editing was messy and the dialogue was weak,13

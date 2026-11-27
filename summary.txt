@@ -1,0 +1,23 @@
+NLP DATASET EXPLORATORY SUMMARY
+==================================
+Number of records: 8
+Number of unique labels: 2
+Missing raw reviews: 0
+Duplicate raw reviews: 0
+
+Review word-count statistics:
+count     8.00000
+mean      9.62500
+std       1.92261
+min       8.00000
+25%       8.00000
+50%       9.00000
+75%      10.50000
+max      13.00000
+
+Label distribution:
+sentiment
+positive    4
+negative    4
+
+Vocabulary size: 52
